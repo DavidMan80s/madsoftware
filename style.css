@@ -56,3 +56,21 @@ footer p + p { margin-top: .5rem; }
 
 @media (max-width: 40rem) { .app { grid-template-columns: minmax(0, 1fr); } }
 @media (prefers-reduced-motion: reduce) { .pupil { transition: none; } }
+
+.small { font-size: 1rem; }
+.small a, .policy a, .bar a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.small a:focus-visible, .policy a:focus-visible, .bar a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+
+/* Policy pages: plain reading text under a yellow title bar. */
+.policy-page { display: block; }
+.bar { background: var(--yellow); color: var(--ink); padding: clamp(1.5rem, 5vw, 3rem) var(--gutter); }
+.bar div, .policy { max-width: 44rem; margin-inline: auto; }
+.bar a { font-weight: 700; }
+.bar h1 { margin-top: .75rem; font-size: clamp(1.75rem, 5vw, 2.75rem); line-height: 1.15; letter-spacing: -.02em; text-wrap: balance; }
+.policy { box-sizing: content-box; padding: 2rem var(--gutter) 4rem; font-weight: 500; line-height: 1.6; }
+.policy h2 { margin-top: 2.5rem; font-size: 1.5rem; line-height: 1.25; letter-spacing: 0; }
+.policy p { margin-top: 1rem; }
+.policy ul { margin-top: 1rem; padding-left: 1.4rem; }
+.policy li + li { margin-top: .6rem; }
+.policy a { color: var(--yellow); }
+.policy code { overflow-wrap: anywhere; }
