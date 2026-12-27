@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAD Software</title>
+<meta name="description" content="Apps by MAD Software, including BeamMP Server Manager for Windows.">
+<link rel="canonical" href="https://madsoftware.gotpants.co.uk/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MAD Software">
+<meta property="og:description" content="BeamMP Server Manager for Windows.">
+<meta property="og:url" content="https://madsoftware.gotpants.co.uk/">
+<meta property="og:image" content="https://madsoftware.gotpants.co.uk/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffcf1f">
+<link rel="icon" type="image/svg+xml" href="img/icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <h1><svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -70 424 256" role="img" aria-label="MAD Software"><clipPath id="e0"><circle cx="220" cy="52" r="48"/></clipPath><circle cx="220" cy="52" r="48" fill="#fff"/><circle class="pupil" cx="234" cy="68" r="14" fill="#16130c"/><polygon points="160,-10 280,-10 280,62 160,20" fill="#16130c" clip-path="url(#e0)"/><circle cx="220" cy="52" r="48" fill="none" stroke="#16130c" stroke-width="20"/><clipPath id="e1"><circle cx="356" cy="52" r="48"/></clipPath><circle cx="356" cy="52" r="48" fill="#fff"/><circle class="pupil" cx="342" cy="68" r="14" fill="#16130c"/><polygon points="416,-10 296,-10 296,62 416,20" fill="#16130c" clip-path="url(#e1)"/><circle cx="356" cy="52" r="48" fill="none" stroke="#16130c" stroke-width="20"/><path fill="none" stroke="#16130c" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" d="M0 100V4M0 36A32 32 0 0 1 64 36V100M64 36A32 32 0 0 1 128 36V100M268 4V100M404 -60V100"/><g transform="translate(-6.0 142) scale(0.34)" fill="none" stroke="#16130c" stroke-width="23.5294" stroke-linecap="round" stroke-linejoin="round"><path transform="translate(0)" d="M58 14C50 4 40 0 30 0C14 0 2 9 2 25C2 42 16 46 30 50C46 54 60 59 60 76C60 92 46 100 30 100C17 100 6 95 0 85"/><path transform="translate(149.647)" d="M48 0A48 50 0 1 0 48 100A48 50 0 1 0 48 0Z"/><path transform="translate(335.294)" d="M54 0H0V100M0 50H46"/><path transform="translate(478.941)" d="M0 0H70M35 0V100"/><path transform="translate(638.588)" d="M0 0L29 100L58 14L87 100L116 0"/><path transform="translate(844.235)" d="M0 100L42 0L84 100M15 66H69"/><path transform="translate(1017.88)" d="M0 100V0H34A27 27 0 0 1 34 54H0M34 54L62 100"/><path transform="translate(1169.53)" d="M54 0H0V100H54M0 50H46"/></g></svg></h1>
+</header>
+
+<main>
+  <!--
+    To add an app, copy the <article> block.
+    To link a store, wrap the text inside its <li> and it becomes a button:
+      <li><a href="https://store-page">Microsoft Store</a></li>
+  -->
+  <article class="app" id="beammp-server-manager">
+    <img src="img/beammp-server-manager.png" width="256" height="256" alt="">
+    <div>
+      <h2>BeamMP Server Manager</h2>
+      <p>Run a BeamMP server on your own Windows PC. Change settings, maps and mods, and see who's playing, without editing config files by hand.</p>
+      <ul class="stores">
+        <li><a href="https://github.com/DavidMan80s/BeamMP-Server-Launcher/releases/latest">Download for Windows on GitHub</a></li>
+        <li>Coming soon to the Microsoft Store</li>
+      </ul>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <p>BeamMP Server Manager is unofficial. It is not affiliated with or endorsed by the BeamMP team or BeamNG GmbH. BeamMP and BeamNG.drive are trademarks of their respective owners.</p>
+  <p>© 2026 MAD Software</p>
+</footer>
+
+<script>
+// The logo's eyes follow the pointer.
+const pupils = document.querySelectorAll('.pupil');
+addEventListener('pointermove', e => {
+  for (const p of pupils) {
+    const svg = p.ownerSVGElement.getBoundingClientRect();
+    const scale = svg.width / 424;
+    const eyeX = +p.getAttribute('cx') < 288 ? 220 : 356;
+    const dx = e.clientX - (svg.left + (eyeX + 10) * scale);
+    const dy = e.clientY - (svg.top + (52 + 70) * scale);
+    const d = Math.hypot(dx, dy) || 1;
+    const x = eyeX + 16 * dx / d, y = 67 + 6 * dy / d;
+    p.style.transform = `translate(${x - p.getAttribute('cx')}px, ${y - 68}px)`;
+  }
+});
+</script>
+</body>
+</html>
