@@ -85,3 +85,21 @@ footer p + p { margin-top: .5rem; }
   .phones { grid-template-columns: repeat(3, 62vw); overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: var(--gutter); margin-inline: calc(-1 * var(--gutter)); padding: 0 var(--gutter) .75rem; }
   .phones img { scroll-snap-align: start; }
 }
+
+/* Launcher screenshots: big one and phone on top (equal heights), three below. Each opens full size. */
+.shots { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.75rem 1.5rem; }
+.shots figure { margin: 0; }
+.shots img { display: block; width: 100%; height: auto; border-radius: .75rem; border: 1px solid #45433c; }
+.shots a:focus-visible img { outline: 3px solid var(--white); outline-offset: 4px; }
+.shots figcaption { margin-top: .6rem; font-size: 1rem; }
+@media (min-width: 40.01rem) {
+  .shots { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .shots figure { grid-column: span 4; }
+  .shots figure:first-child { grid-column: 1 / span 9; }
+  .shots .shot--phone { grid-column: span 3; }
+  .shots figure:first-child img { aspect-ratio: 1600 / 899; }
+}
+@media (max-width: 40rem) {
+  .shots { grid-template-columns: minmax(0, 1fr); }
+  .shots .shot--phone { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: center; }
+}
