@@ -50,7 +50,7 @@ h2 {
 .stores a:hover { background: var(--white); }
 .stores a:focus-visible { outline: 3px solid var(--white); outline-offset: 4px; }
 
-footer { padding: 0 var(--gutter) 2.5rem; font-size: .9375rem; color: #c9c3b4; }
+footer { padding: 2.5rem var(--gutter); font-size: .9375rem; color: #c9c3b4; }
 footer p { max-width: 46rem; }
 footer p + p { margin-top: .5rem; }
 
@@ -74,3 +74,14 @@ footer p + p { margin-top: .5rem; }
 .policy li + li { margin-top: .6rem; }
 .policy a { color: var(--yellow); }
 .policy code { overflow-wrap: anywhere; }
+
+/* Benson: its own plum and amber, with phone screenshots. */
+.app--benson { background: #4b1e45; }
+.app--benson h2 { color: #f5b642; }
+.phones { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 17rem)); gap: clamp(1rem, 3vw, 2.5rem); }
+.phones img { border-radius: 1.25rem; }
+.phones:focus-visible { outline: 3px solid var(--white); outline-offset: 6px; }
+@media (max-width: 40rem) {
+  .phones { grid-template-columns: repeat(3, 62vw); overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: var(--gutter); margin-inline: calc(-1 * var(--gutter)); padding: 0 var(--gutter) .75rem; }
+  .phones img { scroll-snap-align: start; }
+}
