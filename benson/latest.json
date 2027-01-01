@@ -1,8 +1,8 @@
 {
-    "versionCode":  13,
-    "versionName":  "0.9.0",
-    "file":  "Benson-0.9.0.apk",
-    "size":  5637167,
-    "sha256":  "ecabd7dbed0eac6098dbf3a039aea109816a13aaea6bcd64aa955b04cd8a73fd",
-    "notes":  "The first version from the MAD Software website.\nBenson can now tell you when there is a new version and install it for you."
+    "versionCode":  14,
+    "versionName":  "0.10.0",
+    "file":  "Benson-0.10.0.apk",
+    "size":  5698719,
+    "sha256":  "98cb007a59696add1a71d90bf181a2025f09a2dae18075dc7dadb089ad12f9e9",
+    "notes":  "New: Links. Save web addresses, put them in your own categories, and group, sort and open them.\nPress Share in another app, such as Instagram or Chrome, and choose Benson to save a link."
 }
