@@ -58,8 +58,10 @@
       <p>Keep track of the things that are easy to forget: bills, income, savings, warranties, vehicle dates and work, appointments, medication and blood pressure readings. Benson reminds you when something is due, and you can hide any section you don't need.</p>
       <p>Your information is kept on your phone. There's no Benson account and no adverts, and backups are optional.</p>
       <ul class="stores">
-        <li>In development for Android</li>
+        <li><a id="benson-download" href="benson/Benson-0.9.0.apk">Download for Android</a></li>
+        <li>Free, for Android 9 or later</li>
       </ul>
+      <p class="small">Android will ask you to allow the install, because it isn't from an app store. After that, Benson tells you when there's a new version. <a href="benson/privacy.html">Privacy policy</a></p>
     </div>
     <div class="phones" tabindex="0" role="group" aria-label="Benson screenshots">
       <img src="img/benson-today.webp" width="720" height="1472" loading="lazy" alt="Today screen: the next bill to pay, today's medication and what's coming up">
@@ -75,6 +77,13 @@
 </footer>
 
 <script>
+// Points the download at the newest Benson. benson/latest.json is also what the app checks.
+fetch('benson/latest.json').then(r => r.json()).then(latest => {
+  const link = document.getElementById('benson-download');
+  link.href = 'benson/' + encodeURIComponent(latest.file);
+  link.textContent = `Download Benson ${latest.versionName} for Android`;
+}).catch(() => {});
+
 // The logo's eyes follow the pointer.
 const pupils = document.querySelectorAll('.pupil');
 addEventListener('pointermove', e => {
