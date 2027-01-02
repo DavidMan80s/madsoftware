@@ -1,8 +1,8 @@
 {
-    "versionCode":  14,
-    "versionName":  "0.10.0",
-    "file":  "Benson-0.10.0.apk",
-    "size":  5698719,
-    "sha256":  "98cb007a59696add1a71d90bf181a2025f09a2dae18075dc7dadb089ad12f9e9",
-    "notes":  "New: Links. Save web addresses, put them in your own categories, and group, sort and open them.\nPress Share in another app, such as Instagram or Chrome, and choose Benson to save a link."
+    "versionCode":  15,
+    "versionName":  "0.11.0",
+    "file":  "Benson-0.11.0.apk",
+    "size":  6006367,
+    "sha256":  "707a4f490ea656d375047ab9b89045367ce29303694946129f8e7ec0b30ed034",
+    "notes":  "New: Holidays. A countdown on Today, travel insurance, car parking, and a warning if a passport or health card expires before you get home.\nNew: House maintenance. Each service for things like the boiler, who did it, what it cost and when the next is due.\nNew: Subscriptions. Who they\u0027re for, how they\u0027re paid, and a reminder before a free trial ends.\nMortgage: log overpayments and see how much more you can overpay this year.\nVehicles: larger cards with your own photo, tyre sizes and pressures, and insurance details.\nWhat\u0027s new: a list of changes, shown once after each update."
 }
